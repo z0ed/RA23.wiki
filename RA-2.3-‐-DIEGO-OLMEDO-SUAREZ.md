@@ -173,8 +173,7 @@ Con el tanque vacío todos los rectángulos quedan ocultos y se ve el fondo blan
 | VACIO | `PLC_PRG.EMPTY` | Azul |
 | ANOMALIA | `PLC_PRG.ERROR` | Gris |
 
-<!-- Inserta aquí la captura de la HMI en modo edición -->
-![HMI en CODESYS](URL_DE_LA_IMAGEN)
+<img width="1119" height="513" alt="imagen" src="https://github.com/user-attachments/assets/37966ac4-8183-4e2b-8284-546e78ccd59c" />
 
 ---
 
@@ -192,6 +191,14 @@ La simulación se ejecutó en el modo **Simulación** de CODESYS, sin hardware c
 | 6 | 0 | 0 | 1 | ERROR | ☐ |
 | 7 | 0 | 1 | 1 | ERROR | ☐ |
 | 8 | 1 | 0 | 1 | ERROR | ☐ |
+
+<img width="883" height="513" alt="imagen" src="https://github.com/user-attachments/assets/89cbe7f9-ee4b-45cb-82ae-8ca7c58640f8" />
+
+<img width="866" height="460" alt="imagen" src="https://github.com/user-attachments/assets/29742afd-4bc0-4352-9ec5-ed8997647baa" />
+
+<img width="843" height="479" alt="imagen" src="https://github.com/user-attachments/assets/fc9d8741-ff9d-4099-a7df-e50554a28312" />
+
+<img width="897" height="432" alt="imagen" src="https://github.com/user-attachments/assets/c7d94f74-2fd9-4a5e-8db7-61bb7b1ce019" />
 
 
 
@@ -244,17 +251,10 @@ El programa Ladder se replicó en **OpenPLC Editor**, se compiló para **Arduino
 
 **Variables con dirección física**
 
-```
-VAR
-    MINIMUMFILL AT %IX0.0 : BOOL;
-    MIDDLE      AT %IX0.1 : BOOL;
-    TOPOVERFLOW AT %IX0.2 : BOOL;
-    CORRECT     AT %QX0.0 : BOOL;
-    lvlLOW      AT %QX0.1 : BOOL;
-    lvlHIGH     AT %QX0.2 : BOOL;
-    EMPTY       AT %QX0.3 : BOOL;
-    ERROR       AT %QX0.4 : BOOL;
-END_VAR
+<img width="1422" height="373" alt="imagen" src="https://github.com/user-attachments/assets/202df57b-f230-41b6-a4d6-37ee68a423c4" />
+
+
+
 ```
 
 En OpenPLC las salidas `LOW` y `HIGH` se renombraron a `lvlLOW` y `lvlHIGH`, porque `LOW` y `HIGH` son palabras reservadas del entorno de Arduino y pueden generar conflictos al compilar.
@@ -289,9 +289,12 @@ En OpenPLC las salidas `LOW` y `HIGH` se renombraron a `lvlLOW` y `lvlHIGH`, por
 3. Al revisar las redes se encontró un error en la red 3 (TOPOVERFLOW sin negar en la red de CORRECT), que se corrigió.
 4. Al intentar cargar la versión corregida desde el depurador, la carga falló con el error `cannot open port COM7: Access is denied`. El puerto seguía ocupado por la sesión de monitoreo abierta en el editor. Para cargar correctamente hay que desconectar la sesión (*Disconnect*), reconectar el USB y volver a subir el programa.
 
-<!-- Inserta aquí capturas de las variables, las redes y la carga exitosa -->
-![Variables en OpenPLC](URL_DE_LA_IMAGEN)
-![Red 5 en OpenPLC](URL_DE_LA_IMAGEN)
+<img width="1463" height="488" alt="imagen" src="https://github.com/user-attachments/assets/261e6bd5-6cbd-4344-a751-64c342de98a4" />
+
+
+<img width="1462" height="542" alt="imagen" src="https://github.com/user-attachments/assets/e6f43dc1-1282-402d-8d51-cf04fdae63ec" />
+
+<img width="1460" height="591" alt="imagen" src="https://github.com/user-attachments/assets/e87a33ab-d257-4f59-a819-632afc4cbb1c" />
 
 ---
 

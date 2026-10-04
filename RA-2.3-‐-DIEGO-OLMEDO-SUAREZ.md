@@ -302,33 +302,6 @@ En OpenPLC las salidas `LOW` y `HIGH` se renombraron a `lvlLOW` y `lvlHIGH`, por
 
 **Resultado:** el montaje parece estar correctamente cableado, pero el sistema no funcionó en hardware. Ningún LED se encendió, ni siquiera EMPTY, que debería activarse sin presionar ningún pulsador.
 
-**Verificaciones realizadas**
-
-| Verificación | Resultado |
-| --- | --- |
-| Protoboard probada previamente con un LED y 5V | ✅ Funciona |
-| Riel de GND de las resistencias de los LEDs conectado al GND del Arduino | ✅ Conectado |
-| Cableado de pulsadores, LEDs y resistencias revisado contra la asignación de pines | ✅ Aparentemente correcto |
-| Arduino alimentado por USB (LED ON encendido) | ✅ |
-| Compilación del programa en OpenPLC | ✅ Sin errores |
-| Comunicación del editor con el Arduino (Modbus RTU por COM7) | ✅ Conectado |
-| LEDs encendiendo según la lógica | ❌ Ningún LED enciende |
-
-**Posibles causas pendientes de descartar**
-
-- La versión corregida del programa no quedó cargada en el Arduino, porque la última carga falló por el puerto COM ocupado.
-- Algún cable de salida no llega al pin esperado (8 a 12) o algún LED quedó con la polaridad invertida.
-- La asignación de pines de OpenPLC no se aplicó como se esperaba en el firmware.
-
-Como siguiente paso se propone cargar un programa de prueba directamente desde el Arduino IDE que encienda los pines 8 a 12 en secuencia. Esto permite separar un problema de cableado de uno de configuración en OpenPLC.
-
-| Prueba | Pulsadores presionados | LED esperado | Resultado |
-| --- | --- | --- | :-: |
-| Tanque vacío | Ninguno | EMPTY | ❌ |
-| Nivel bajo | MINIMUMFILL | LOW | ❌ |
-| Nivel correcto | MINIMUMFILL + MIDDLE | CORRECT | ❌ |
-| Desbordamiento | Los tres | HIGH | ❌ |
-| Falla de sensor | Solo MIDDLE | ERROR | ❌ |
 
 
 ---

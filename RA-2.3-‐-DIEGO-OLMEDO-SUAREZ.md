@@ -193,10 +193,7 @@ La simulación se ejecutó en el modo **Simulación** de CODESYS, sin hardware c
 | 7 | 0 | 1 | 1 | ERROR | ☐ |
 | 8 | 1 | 0 | 1 | ERROR | ☐ |
 
-<!-- Inserta aquí las capturas de la simulación (una por estado) -->
-![Simulación - tanque vacío](URL_DE_LA_IMAGEN)
-![Simulación - nivel correcto](URL_DE_LA_IMAGEN)
-![Simulación - error de sensor](URL_DE_LA_IMAGEN)
+
 
 ---
 
@@ -236,8 +233,8 @@ El circuito se armó en una protoboard de 400 puntos conectada a un Arduino UNO.
 - **Pulsadores:** cada uno cruza el canal central. Se conectan por esquinas diagonales, para que el circuito funcione sin importar la orientación interna del pulsador. Un lado recibe 5V y el otro va al pin del Arduino, con una resistencia de 10 kΩ a GND que mantiene la entrada en 0 mientras no se presiona.
 - **LEDs:** el pin del Arduino va al ánodo (pata larga). El cátodo va a GND a través de una resistencia de 220 Ω, lo que limita la corriente a unos 14 mA.
 
-<!-- Inserta aquí fotos del montaje -->
-![Montaje en protoboard](URL_DE_LA_IMAGEN)
+<img width="829" height="467" alt="imagen" src="https://github.com/user-attachments/assets/b1af5d28-d6f1-4c75-be2c-ceef7d8b3e3e" />
+
 
 ---
 
@@ -330,8 +327,6 @@ Como siguiente paso se propone cargar un programa de prueba directamente desde e
 | Desbordamiento | Los tres | HIGH | ❌ |
 | Falla de sensor | Solo MIDDLE | ERROR | ❌ |
 
-<!-- Inserta aquí fotos del montaje final -->
-![Montaje final](URL_DE_LA_IMAGEN)
 
 ---
 

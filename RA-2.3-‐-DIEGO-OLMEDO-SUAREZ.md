@@ -1,7 +1,7 @@
-# Monitoreo de nivel de un tanque químico con lógica Ladder
+ RA 2.3 # Monitoreo de nivel de un tanque químico con lógica Ladder
 
-**Curso:** [Nombre del curso] | **Estudiante:** [Tu nombre]
-**Fecha:** [Fecha] | **Universidad:** [Universidad]
+Diego Olmedo ID: 244622
+Universidad: Universidad de La Sabana.
 
 ---
 

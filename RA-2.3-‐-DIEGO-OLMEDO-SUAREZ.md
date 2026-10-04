@@ -267,7 +267,7 @@ En OpenPLC las salidas `LOW` y `HIGH` se renombraron a `lvlLOW` y `lvlHIGH`, por
       |       |       |       |
       +--| |--+       +--|/|--+
          MIDDLE        MINIMUMFILL
-```
+
 
 **Configuración de pines:** por defecto, OpenPLC asigna al Arduino UNO solo 4 salidas digitales (pines 7, 8, 12 y 13), así que la dirección `%QX0.4` no existiría. En la tabla *Pin Mapping* de la configuración de la placa se definieron manualmente las 8 asignaciones:
 
